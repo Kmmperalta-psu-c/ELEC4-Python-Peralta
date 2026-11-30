@@ -1,10 +1,11 @@
-
 # ELEC4 - Python Activities
 
-**Name:** Kristine Mae Peralta  
-**Section:** IV-BSIT C  
+**Name:** Kristine Mae M. Peralta  
+**Section:** IV-BSIT-C  
 **Course Code:** ELEC 4  
 **Course Title:** Python Programming
+
+---
 
 ## Set 1 Activities
 
@@ -48,10 +49,57 @@ Run:
 python set1/p4/p4_exceptions.py
 ```
 
+---
+
+## Set 2 Activities
+
+### P5 - File Input/Output
+Uses file handling to add, display, search, and update student records. Records are saved in a text file for persistence.
+
+Folder: [P5 Activity](set2/p5/)
+
+Run:
+```bash
+python set2/p5/p5_file_system.py
+```
+
+### P6 - Recursion Toolkit
+Demonstrates recursion through factorial, Fibonacci sequence, sum of numbers, and recursive search operations.
+
+Folder: [P6 Activity](set2/p6/)
+
+Run:
+```bash
+python set2/p6/p6_recursion.py
+```
+
+### P7 - Student Management System with Classes
+Uses object-oriented programming concepts, including classes, objects, encapsulation, and methods to manage student and subject information.
+
+Folder: [P7 Activity](set2/p7/)
+
+Run:
+```bash
+python set2/p7/p7_classes.py
+```
+
+### P8 - Inheritance and Polymorphism
+Demonstrates inheritance using a parent Person class and Student and Teacher child classes. Method overriding and polymorphism are demonstrated using a list of objects.
+
+Folder: [P8 Activity](set2/p8/)
+
+Run:
+```bash
+python set2/p8/p8_inheritance.py
+```
+
+---
 
 ## Screenshots
 
-### P1 - Student Grade Calculator
+### Set 1
+
+#### P1 - Student Grade Calculator
 
 **Passed Output**
 
@@ -61,13 +109,13 @@ python set1/p4/p4_exceptions.py
 
 ![P1 Failed](set1/p1/screenshots/failed.png)
 
-### P2 - Custom Module
+#### P2 - Custom Module
 
 **Generated Report**
 
 ![P2 Report](set1/p2/screenshots/report_generated.png)
 
-### P3 - Student Record Manager
+#### P3 - Student Record Manager
 
 **Add Student**
 
@@ -89,7 +137,7 @@ python set1/p4/p4_exceptions.py
 
 ![P3 Display](set1/p3/screenshots/display.png)
 
-### P4 - Safe Menu
+#### P4 - Safe Menu
 
 **Division by Zero**
 
@@ -106,3 +154,59 @@ python set1/p4/p4_exceptions.py
 **Missing File**
 
 ![P4 Missing File](set1/p4/screenshots/missing_file.png)
+
+### Set 2
+
+#### P5 - File Input/Output
+
+**Add Student**
+
+![P5 Add Student](set2/p5/screenshots/add_student.png)
+
+**Display All Students**
+
+![P5 Display](set2/p5/screenshots/display_all_students.png)
+
+**Search Students**
+
+![P5 Search](set2/p5/screenshots/search_students.png)
+
+**Update Students**
+
+![P5 Update](set2/p5/screenshots/update_students.png)
+
+**File Persistence**
+
+![P5 Persistence](set2/p5/screenshots/file_persistence.png)
+
+#### P6 - Recursion Toolkit
+
+**Factorial**
+
+![P6 Factorial](set2/p6/screenshots/factorial.png)
+
+**Fibonacci**
+
+![P6 Fibonacci](set2/p6/screenshots/fibonacci.png)
+
+**Sum of Numbers**
+
+![P6 Sum](set2/p6/screenshots/sum_of_numbers.png)
+
+**Recursive Search**
+
+![P6 Search](set2/p6/screenshots/recursive_search.png)
+
+#### P7 - Student Management System with Classes
+
+**Student Management Output**
+
+![P7 Student Management](set2/p7/screenshots/p7_student_management.png)
+
+#### P8 - Inheritance and Polymorphism
+
+**Inheritance and Polymorphism Output**
+
+![P8 Inheritance and Polymorphism](set2/p8/screenshots/inheritance_polymorphism.png)
+
+
