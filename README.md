@@ -3,7 +3,7 @@
 **Name:** Kristine Mae M. Peralta  
 **Section:** IV-BSIT-C  
 **Course Code:** ELEC 4  
-**Course Title:** [Enter your official course title]
+**Course Title:** Python Programming
 
 ---
 
@@ -155,8 +155,6 @@ python set2/p8/p8_inheritance.py
 
 ![P4 Missing File](set1/p4/screenshots/missing_file.png)
 
----
-
 ### Set 2
 
 #### P5 - File Input/Output
@@ -210,3 +208,5 @@ python set2/p8/p8_inheritance.py
 **Inheritance and Polymorphism Output**
 
 ![P8 Inheritance and Polymorphism](set2/p8/screenshots/inheritance_polymorphism.png)
+=======
+
