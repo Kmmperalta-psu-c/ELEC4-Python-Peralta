@@ -1,0 +1,5 @@
+2023001,Kristine Mae M. Peralta,BSIT-C,90.0
+2023002,Maicah P. Cuaresma,BSIT-C,98.0
+2023003,Joyce B. Salvador,BSIT-C,87.0
+2023004,Lloyd D. Valdez,BSIT-C,84.0
+2023005,Atom Tanabodee,BSIT-B,96.0
