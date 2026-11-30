@@ -208,5 +208,5 @@ python set2/p8/p8_inheritance.py
 **Inheritance and Polymorphism Output**
 
 ![P8 Inheritance and Polymorphism](set2/p8/screenshots/inheritance_polymorphism.png)
-=======
+
 
